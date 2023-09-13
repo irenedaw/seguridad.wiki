@@ -1,15 +1,16 @@
-Políticas de contaseñas
+## Políticas de contaseñas
 
 ## Ataque contra las contraseñas
-Fuerza bruta
-Ataques de diccionario
-Phishing
-Ataque keylogger
+* Fuerza bruta
+* Ataques de diccionario
+* Phishing
+* Ataque keylogger
 
-Normas de seguridad
-No utilizar patrones sencillos, por ejemplo una palabra seguida de tres números.
-No reciclar contarseñas
-No usar expresiones hechas
+## Normas de seguridad
+
+* No utilizar patrones sencillos, por ejemplo una palabra seguida de tres números.
+* No reciclar contarseñas
+* No usar expresiones hechas
 
 **Generación de contraseñas**
 
